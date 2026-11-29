@@ -137,6 +137,12 @@
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/49af9a1d-d1a5-4055-9f94-01d19abca3ea",
             "percent": 100,
             "completedAt": "2026-09-07"
+        },
+        {
+            "user": "Explorer",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/49af9a1d-d1a5-4055-9f94-01d19abca3ea",
+            "percent": 100,
+            "completedAt": "2026-11-24"
         }
     ]
 }

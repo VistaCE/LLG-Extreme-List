@@ -13,18 +13,6 @@
     "videoOnYoutube": true,
     "records": [
         {
-            "user": "CapTheCat",
-            "link": "https://youtu.be/6FfSOsrsrww",
-            "percent": 100,
-            "completedAt": "2023-12-10"
-        },
-        {
-            "user": "funnyname.txt",
-            "link": "https://youtu.be/hpl6uJwet8k",
-            "percent": 100,
-            "completedAt": "2024-09-18"
-        },
-        {
             "user": "Eternity",
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/3464a871-43e7-41ab-89fb-d96f7953a2d4",
             "percent": 100,
@@ -329,6 +317,18 @@
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/3464a871-43e7-41ab-89fb-d96f7953a2d4",
             "percent": 100,
             "completedAt": "2026-11-20"
+        },
+        {
+            "user": "CapTheCat",
+            "link": "https://youtu.be/6FfSOsrsrww",
+            "percent": 100,
+            "completedAt": "2023-12-10"
+        },
+        {
+            "user": "funnyname.txt",
+            "link": "https://youtu.be/hpl6uJwet8k",
+            "percent": 100,
+            "completedAt": "2024-09-18"
         }
     ]
 }
