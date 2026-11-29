@@ -4,11 +4,6 @@
         "name": "Sdddg",
         "link": "https://www.youtube.com/@Sdddg753"
     },
-        {
-        "role": "Owner",
-        "name": "VistaCE",
-        "link": "https://www.youtube.com/playlist?list=PLeIQvRKTCHxoT6szVkKzbjZoBGuITTpUf"
-    },
     {
         "role": "admin",
         "name": "H",
@@ -29,7 +24,12 @@
         "name": "gummyelephant1",
         "link": "https://www.youtube.com/playlist?list=PLeIQvRKTCHxoT6szVkKzbjZoBGuITTpUf"
     },
-        {
+    {
+        "role": "dev",
+        "name": "VistaCE",
+        "link": "https://www.youtube.com/playlist?list=PLeIQvRKTCHxoT6szVkKzbjZoBGuITTpUf"
+    },
+    {
         "role": "dev",
         "name": "XDtoMe",
         "link": "https://www.youtube.com/@XDtoMe"
