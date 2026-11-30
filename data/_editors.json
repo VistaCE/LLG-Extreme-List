@@ -4,10 +4,15 @@
         "name": "Sdddg",
         "link": "https://www.youtube.com/@Sdddg753"
     },
+            {
+        "role": "owner",
+        "name": "VistaCE",
+        "link": "https://www.youtube.com/@StartPositionGD"
+    },
     {
         "role": "admin",
         "name": "H",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "link": "https://www.youtube.com/@MEGAkillington"
     },
     {
         "role": "helper",
@@ -23,11 +28,6 @@
         "role": "helper",
         "name": "gummyelephant1",
         "link": "https://www.youtube.com/@gummyelephanttung"
-    },
-    {
-        "role": "dev",
-        "name": "VistaCE",
-        "link": "https://www.youtube.com/playlist?list=PLeIQvRKTCHxoT6szVkKzbjZoBGuITTpUf"
     },
     {
         "role": "dev",
