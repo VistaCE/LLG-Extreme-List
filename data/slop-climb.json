@@ -10,7 +10,7 @@
     "difficulty": "Tier XI",
     "label": "yellow",
     "verification": "https://youtu.be/n4cG3YvALxY",
-    "videoPartial": false,
+    "videoPartial": true,
     "videoOnYoutube": true,
     "records": []
 }
