@@ -12,5 +12,12 @@
     "verification": "https://youtu.be/aKWQLLtFxMw",
     "videoPartial": false,
     "videoOnYoutube": true,
-    "records": []
+    "records": [
+        {
+            "user": "Sdddg",
+            "link": "https://youtu.be/bwRRsOnWTFE",
+            "percent": 100,
+            "completedAt": "2026-12-04"
+        }
+    ]
 }
