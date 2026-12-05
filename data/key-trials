@@ -1,0 +1,22 @@
+{
+    "id": "dd287065-6301-47ee-938d-cf78802f41d8",
+    "name": "Key Trials",
+    "link": "https://www.doodleslauncher.com/LawsonLevelsGallery?level=dd287065-6301-47ee-938d-cf78802f41d8",
+    "creators": [
+        "AverageTryhard"
+    ],
+    "verifier": "AverageTryhard",
+    "firstVictor": "ashfalcons44",
+    "difficulty": "Tier X",
+    "verification": "",
+    "videoPartial": false,
+    "videoOnYoutube": false,
+    "records": [
+        {
+            "user": "ashfalcons44",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/dd287065-6301-47ee-938d-cf78802f41d8",
+            "percent": 100,
+            "completedAt": "2026-12-02"
+        }
+    ]
+}
