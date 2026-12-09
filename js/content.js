@@ -9,7 +9,7 @@ const dir = './data';
  * Players left off the leaderboard. Their verifications,
  * records and levels still show on the list as normal.
  */
-const hiddenFromLeaderboard = ['AnOrangeGamer'];
+const hiddenFromLeaderboard = ['AnOrangeGamer', 'LLGgamer140'];
 
 export async function fetchList() {
     const listResult = await fetch(`${dir}/_list.json`);
