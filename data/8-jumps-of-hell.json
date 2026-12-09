@@ -8,9 +8,9 @@
     "verifier": "www",
     "firstVictor": "Fun",
     "difficulty": "Tier VI",
-    "verification": "",
+    "verification": "https://youtu.be/qrkGWo0dOo4",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "Fun",
@@ -26,7 +26,7 @@
         },
         {
             "user": "H",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/27cd9bca-c1de-4f51-a4ae-0c337a8aa0d9",
+            "link": "https://youtu.be/qrkGWo0dOo4",
             "percent": 100,
             "completedAt": "2026-06-10"
         },
