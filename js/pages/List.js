@@ -28,10 +28,6 @@ const labelMap = {
         name: "Red",
         text: "Likely to be moved down / deemed easier than its current placement.",
     },
-    purple: {
-        name: "Pink",
-        text: "???",
-    },
     cyan: {
         name: "Cyan",
         text: "Newly placed level.",
