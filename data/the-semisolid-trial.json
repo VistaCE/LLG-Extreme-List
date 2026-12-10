@@ -8,7 +8,7 @@
     "verifier": "Eternity",
     "firstVictor": "Fun",
     "difficulty": "Tier III",
-    "label": "red",
+    "label": "",
     "verification": "https://youtu.be/llNUHI_R6nE?si=HsIy_eDox5hGq7c6",
     "videoPartial": false,
     "videoOnYoutube": true,
@@ -45,7 +45,7 @@
         },
         {
             "user": "H",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/38374a44-f2d0-4916-906b-96e72bdff560",
+            "link": "https://youtu.be/llNUHI_R6nE?si=HsIy_eDox5hGq7c6",
             "percent": 100,
             "completedAt": "2025-08-16"
         },
