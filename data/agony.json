@@ -1,0 +1,59 @@
+{
+    "id": "d41b3b19-65b6-4e47-9dfb-922154c3e25e",
+    "name": "Agony",
+    "link": "https://www.doodleslauncher.com/LawsonLevelsGallery?level=d41b3b19-65b6-4e47-9dfb-922154c3e25e",
+    "creators": [
+        "Mullac2013"
+    ],
+    "verifier": "Mullac2013",
+    "firstVictor": "WHOAMI",
+    "difficulty": "Tier I",
+  "label": "cyan",
+    "verification": "",
+    "videoPartial": false,
+    "videoOnYoutube": false,
+    "records": [
+        {
+            "user": "WHOAMI",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa029d3a-bbcf-40f2-8540-d23f21cb86ba",
+            "percent": 100,
+            "completedAt": "2026-11-27"
+        },
+        {
+            "user": "H",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa029d3a-bbcf-40f2-8540-d23f21cb86ba",
+            "percent": 100,
+            "completedAt": "2026-10-27"
+        },
+        {
+            "user": "Sdddg",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa029d3a-bbcf-40f2-8540-d23f21cb86ba",
+            "percent": 100,
+            "completedAt": "2026-10-27"
+        },
+        {
+            "user": "Strenatos",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa029d3a-bbcf-40f2-8540-d23f21cb86ba",
+            "percent": 100,
+            "completedAt": "2026-10-27"
+        },
+        {
+            "user": "CCJCola",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa029d3a-bbcf-40f2-8540-d23f21cb86ba",
+            "percent": 100,
+            "completedAt": "2026-10-27"
+        },
+        {
+            "user": "hj",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa029d3a-bbcf-40f2-8540-d23f21cb86ba",
+            "percent": 100,
+            "completedAt": "2026-10-28"
+        },
+        {
+            "user": "www",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa029d3a-bbcf-40f2-8540-d23f21cb86ba",
+            "percent": 100,
+            "completedAt": "2026-10-29"
+        }
+    ]
+}
