@@ -1,0 +1,40 @@
+{
+    "id": "eb3568a7-2429-4528-9a66-5f8c60668849",
+    "name": "Tutorial",
+    "link": "https://www.doodleslauncher.com/LawsonLevelsGallery?level=eb3568a7-2429-4528-9a66-5f8c60668849",
+    "creators": [
+        "Manti"
+    ],
+    "verifier": "Manti",
+    "firstVictor": "H",
+    "difficulty": "Tier II",
+    "verification": "",
+    "videoPartial": false,
+    "videoOnYoutube": false,
+    "records": [
+        {
+            "user": "H",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa9a9c0e-85ae-47fa-a2b0-62b634f1057d",
+            "percent": 100,
+            "completedAt": "2025-8-19"
+        },
+        {
+            "user": "Strenatos",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa9a9c0e-85ae-47fa-a2b0-62b634f1057d",
+            "percent": 100,
+            "completedAt": "2026-10-7"
+        },
+        {
+            "user": "www",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa9a9c0e-85ae-47fa-a2b0-62b634f1057d",
+            "percent": 100,
+            "completedAt": "2026-10-8"
+        },
+        {
+            "user": "Sdddg",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa9a9c0e-85ae-47fa-a2b0-62b634f1057d",
+            "percent": 100,
+            "completedAt": "2026-10-9"
+        }
+    ]
+}
