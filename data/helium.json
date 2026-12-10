@@ -12,5 +12,12 @@
     "verification": "",
     "videoPartial": false,
     "videoOnYoutube": false,
-    "records": []
+    "records": [
+        {
+            "user": "Sdddg",
+            "link": "https://drive.google.com/file/d/125pljYyPIq2jTKr--gVlBAsCT_0o_CCs/view?usp=sharing",
+            "percent": 100,
+            "completedAt": "2026-12-10"
+        }
+    ]
 }
