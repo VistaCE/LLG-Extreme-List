@@ -1,0 +1,41 @@
+{
+    "id": "6a75f9e6-cdf7-47e3-bf61-54e1762edddd",
+    "name": "Kaizo Jerry",
+    "link": "https://www.doodleslauncher.com/LawsonLevelsGallery?level=6a75f9e6-cdf7-47e3-bf61-54e1762edddd",
+    "creators": [
+        "Manti"
+    ],
+    "verifier": "Manti",
+    "firstVictor": "ashfalcons44",
+    "difficulty": "Tier II",
+    "label": "cyan",
+    "verification": "",
+    "videoPartial": false,
+    "videoOnYoutube": false,
+    "records": [
+        {
+            "user": "ashfalcons44",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa9a9c0e-85ae-47fa-a2b0-62b634f1057d",
+            "percent": 100,
+            "completedAt": "2025-10-29"
+        },
+        {
+            "user": "H",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa9a9c0e-85ae-47fa-a2b0-62b634f1057d",
+            "percent": 100,
+            "completedAt": "2026-10-7"
+        },
+        {
+            "user": "www",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa9a9c0e-85ae-47fa-a2b0-62b634f1057d",
+            "percent": 100,
+            "completedAt": "2026-10-8"
+        },
+        {
+            "user": "Sdddg",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/fa9a9c0e-85ae-47fa-a2b0-62b634f1057d",
+            "percent": 100,
+            "completedAt": "2026-10-9"
+        }
+    ]
+}
