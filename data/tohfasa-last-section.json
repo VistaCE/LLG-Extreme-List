@@ -8,7 +8,7 @@
     "verifier": "Strenatos",
     "firstVictor": "Fun",
     "difficulty": "Tier 0",
-    "verification": "https://youtu.be/rbPj094G_ek?si=7Qx82Ii120iDO2_C",
+    "verification": "https://youtu.be/rbPj094G_ek",
     "videoPartial": false,
     "videoOnYoutube": true,
     "records": [
@@ -20,7 +20,7 @@
         },
         {
             "user": "H",
-            "link": "https://youtu.be/rbPj094G_ek?si=7Qx82Ii120iDO2_C",
+            "link": "https://youtu.be/rbPj094G_ek",
             "percent": 100,
             "completedAt": "2025-06-18"
         },
