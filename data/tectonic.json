@@ -8,7 +8,7 @@
     "verifier": "merio",
     "firstVictor": "Fun",
     "difficulty": "Tier I",
-    "verification": "https://youtu.be/9yNCnATRc5U?si=AVawsPrR9JDSyz0c",
+    "verification": "https://youtu.be/9yNCnATRc5U",
     "videoPartial": false,
     "videoOnYoutube": true,
     "records": [
@@ -20,7 +20,7 @@
         },
         {
             "user": "H",
-            "link": "https://youtu.be/9yNCnATRc5U?si=AVawsPrR9JDSyz0c",
+            "link": "https://youtu.be/9yNCnATRc5U",
             "percent": 100,
             "completedAt": "2025-08-15"
         },
