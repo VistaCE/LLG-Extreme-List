@@ -8,13 +8,13 @@
     "verifier": "fe2 addict",
     "firstVictor": "H",
     "difficulty": "Tier II",
-    "verification": "https://youtu.be/iV99jskmQ_8?si=jXNqMdz2vnTt960_",
+    "verification": "https://youtu.be/iV99jskmQ_8",
     "videoPartial": false,
     "videoOnYoutube": true,
     "records": [
         {
             "user": "H",
-            "link": "https://youtu.be/iV99jskmQ_8?si=jXNqMdz2vnTt960_",
+            "link": "https://youtu.be/iV99jskmQ_8",
             "percent": 100,
             "completedAt": "2026-11-04"
         },
