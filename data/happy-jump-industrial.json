@@ -9,7 +9,7 @@
     "firstVictor": "Strenatos",
     "difficulty": "Tier II",
     "label": "green",
-    "verification": "https://youtu.be/WovzN-LNhCg",
+    "verification": "https://youtu.be/zGqv9F1yQJA?si=RilcwITW_fBRwMDW",
     "videoPartial": false,
     "videoOnYoutube": true,
     "records": [
@@ -45,7 +45,7 @@
         },
         {
             "user": "H",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/4e023043-49bf-4266-8396-554f6273bf13",
+            "link": "https://youtu.be/zGqv9F1yQJA?si=RilcwITW_fBRwMDW",
             "percent": 100,
             "completedAt": "2026-06-18"
         },
@@ -90,12 +90,6 @@
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/4e023043-49bf-4266-8396-554f6273bf13",
             "percent": 100,
             "completedAt": "2026-07-11"
-        },
-        {
-            "user": "LLGgamer140",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/4e023043-49bf-4266-8396-554f6273bf13",
-            "percent": 100,
-            "completedAt": "2026-09-17"
         }
     ]
 }
