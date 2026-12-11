@@ -8,13 +8,13 @@
     "verifier": "Fun",
     "firstVictor": "dingus",
     "difficulty": "Tier VII",
-    "verification": "https://youtu.be/kDNqGOAsx20?si=KkFF7N41xgtE_Ecx",
+    "verification": "https://youtu.be/kDNqGOAsx20",
     "videoPartial": false,
     "videoOnYoutube": true,
     "records": [
         {
             "user": "dingus",
-            "link": "https://youtu.be/kDNqGOAsx20?si=KkFF7N41xgtE_Ecx",
+            "link": "https://youtu.be/kDNqGOAsx20",
             "percent": 100,
             "completedAt": "2025-07-28"
         },
