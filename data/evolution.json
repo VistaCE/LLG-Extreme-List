@@ -1,0 +1,41 @@
+{
+    "id": "f89910d2-3a83-4f74-b40d-7f7175f96770",
+    "name": "Evolution",
+    "link": "https://www.doodleslauncher.com/LawsonLevelsGallery?level=f89910d2-3a83-4f74-b40d-7f7175f96770",
+    "creators": [
+        "Explorer"
+    ],
+    "verifier": "Explorer",
+    "firstVictor": "Strenatos",
+    "difficulty": "Tier IV",
+    "label": "cyan",
+    "verification": "",
+    "videoPartial": false,
+    "videoOnYoutube": false,
+    "records": [
+        {
+            "user": "Strenatos",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/c4d82351-f6bb-4b21-b84a-41efc7408269",
+            "percent": 100,
+            "completedAt": "2026-11-19"
+        },
+        {
+            "user": "Sdddg",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/c4d82351-f6bb-4b21-b84a-41efc7408269",
+            "percent": 100,
+            "completedAt": "2026-11-19"
+        },
+        {
+            "user": "tri",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/c4d82351-f6bb-4b21-b84a-41efc7408269",
+            "percent": 100,
+            "completedAt": "2026-11-19"
+        },
+        {
+            "user": "H",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/c4d82351-f6bb-4b21-b84a-41efc7408269",
+            "percent": 100,
+            "completedAt": "2026-11-19"
+        }
+    ]
+}
