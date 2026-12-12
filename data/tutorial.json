@@ -11,7 +11,7 @@
     "label": "cyan",
     "verification": "https://youtu.be/6p23S0c0uJ8?si=MxcK5_mMtcAmJVPv",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "H",
