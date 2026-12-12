@@ -240,6 +240,12 @@
             "percent": 100,
             "completedAt": "2026-03-08"
         },
+       {
+            "user": "ILL Compendium",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/23b36b17-b92a-4eb8-9c63-bef7bf61bedc",
+            "percent": 100,
+            "completedAt": "2026-04-12"
+        },
         {
             "user": "player123",
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/23b36b17-b92a-4eb8-9c63-bef7bf61bedc",
@@ -293,12 +299,6 @@
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/23b36b17-b92a-4eb8-9c63-bef7bf61bedc",
             "percent": 100,
             "completedAt": "2026-08-09"
-        },
-        {
-            "user": "LLGgamer140",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/23b36b17-b92a-4eb8-9c63-bef7bf61bedc",
-            "percent": 100,
-            "completedAt": "2026-09-01"
         },
         {
             "user": "Cobrax",
