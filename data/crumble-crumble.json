@@ -13,6 +13,12 @@
     "videoOnYoutube": true,
     "records": [
         {
+            "user": "H",
+            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/f69257b2-f6b8-4b47-8fea-0e1c9353936d",
+            "percent": 100,
+            "completedAt": "2026-05-05"
+        },
+        {
             "user": "RemmeringtonYA",
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/f69257b2-f6b8-4b47-8fea-0e1c9353936d",
             "percent": 100,
@@ -104,12 +110,6 @@
         },
         {
             "user": "AnOrangeGamer",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/f69257b2-f6b8-4b47-8fea-0e1c9353936d",
-            "percent": 100,
-            "completedAt": "2026-08-31"
-        },
-        {
-            "user": "LLGgamer140",
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/f69257b2-f6b8-4b47-8fea-0e1c9353936d",
             "percent": 100,
             "completedAt": "2026-08-31"
