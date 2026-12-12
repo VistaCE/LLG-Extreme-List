@@ -9,13 +9,13 @@
     "firstVictor": "H",
     "difficulty": "Tier II",
     "label": "cyan",
-    "verification": "",
+    "verification": "https://youtu.be/tj0HEQ-niVM?si=7GHpNLZIbPLBqcGA",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "H",
-            "link": "",
+            "link": "https://youtu.be/tj0HEQ-niVM?si=7GHpNLZIbPLBqcGA",
             "percent": 100,
             "completedAt": "2026-11-29"
         },
