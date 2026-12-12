@@ -1,0 +1,41 @@
+{
+    "id": "80f32451-4b93-4a51-a5c3-ed65dda21e6f",
+    "name": "steeple v1",
+    "link": "https://www.doodleslauncher.com/LawsonLevelsGallery?level=80f32451-4b93-4a51-a5c3-ed65dda21e6f",
+    "creators": [
+        "PotentialT"
+    ],
+    "verifier": "PotentialT",
+    "firstVictor": "H",
+    "difficulty": "Tier II",
+    "label": "cyan",
+    "verification": "",
+    "videoPartial": false,
+    "videoOnYoutube": false,
+    "records": [
+        {
+            "user": "H",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-11-29"
+        },
+        {
+            "user": "Sdddg",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-11-29"
+        }
+          {
+            "user": "www",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-11-30"
+        }
+          {
+            "user": "potentialtree",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-12-6"
+        }
+    ]
+}
