@@ -10,5 +10,12 @@
     "difficulty": "Tier XI",
     "verification": "https://youtu.be/CgfeDgtlJLU",
     "videoOnYoutube": true,
-    "records": []
+    "records": [
+        {
+            "user": "gummyelephant1",
+            "link": "https://youtu.be/CgfeDgtlJLU",
+            "percent": 100,
+            "completedAt": "2026-12-12"
+        }
+    ]
 }
