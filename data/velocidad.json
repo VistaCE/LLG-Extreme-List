@@ -61,6 +61,12 @@
             "completedAt": "2025-07-15"
         },
         {
+            "user": "XDtoMe",
+            "link": "https://www.youtube.com/watch?v=ex1fNBvkbGI",
+            "percent": 100,
+            "completedAt": "2025-07-27"
+        },
+        {
             "user": "Manti",
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/3464a871-43e7-41ab-89fb-d96f7953a2d4",
             "percent": 100,
@@ -265,12 +271,6 @@
             "completedAt": "2026-08-01"
         },
         {
-            "user": "LLGgamer140",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/3464a871-43e7-41ab-89fb-d96f7953a2d4",
-            "percent": 100,
-            "completedAt": "2026-09-03"
-        },
-        {
             "user": "Gavin",
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/3464a871-43e7-41ab-89fb-d96f7953a2d4",
             "percent": 100,
@@ -299,12 +299,6 @@
             "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/3464a871-43e7-41ab-89fb-d96f7953a2d4",
             "percent": 100,
             "completedAt": "2026-09-22"
-        },
-        {
-            "user": "XDtoMe",
-            "link": "https://youtu.be/HsL9PenlpwA?si=oNG7Gwzg24TQm838",
-            "percent": 100,
-            "completedAt": "2026-10-03"
         },
         {
             "user": "Eclipse",
