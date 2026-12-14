@@ -7,10 +7,10 @@
     ],
     "verifier": "fe2 addict",
     "firstVictor": "Sdddg",
-    "difficulty": "Tier III",
-    "verification": "",
+    "difficulty": "Tier IV",
+    "verification": "https://youtu.be/GeMm0fn7Kos?si=gliUP3bNTFo4MkME",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "Sdddg",
@@ -19,10 +19,10 @@
             "completedAt": "2026-09-29"
         },
         {
-            "user": "LLGgamer140",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/6a88bde2-563a-4636-9ac4-b75d8af4bd9f",
+            "user": "H",
+            "link": "https://youtu.be/GeMm0fn7Kos?si=gliUP3bNTFo4MkME",
             "percent": 100,
-            "completedAt": "2026-09-30"
+            "completedAt": "2026-12-14"
         }
     ]
 }
