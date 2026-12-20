@@ -14,13 +14,13 @@
     "records": [
         {
             "user": "Fun",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/40767ff7-3cc4-4369-bd01-3c76b468e544",
+            "link": "",
             "percent": 100,
             "completedAt": "2026-06-20"
         },
         {
             "user": "www",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/40767ff7-3cc4-4369-bd01-3c76b468e544",
+            "link": "",
             "percent": 100,
             "completedAt": "2026-06-26"
         }
