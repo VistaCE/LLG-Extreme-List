@@ -8,9 +8,9 @@
     "verifier": "www",
     "firstVictor": "Strenatos",
     "difficulty": "Tier III",
-    "verification": "",
+    "verification": "https://youtu.be/T7AB4naiH58?si=zcfxjaSCp81Db7Wp",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "Strenatos",
@@ -44,7 +44,7 @@
         },
         {
             "user": "H",
-            "link": "",
+            "link": "https://youtu.be/T7AB4naiH58?si=zcfxjaSCp81Db7Wp",
             "percent": 100,
             "completedAt": "2026-03-17"
         },
