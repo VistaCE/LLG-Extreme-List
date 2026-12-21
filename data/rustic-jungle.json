@@ -7,45 +7,39 @@
     ],
     "verifier": "fe2 addict",
     "difficulty": "Tier II",
-    "verification": "",
+    "verification": "https://youtu.be/MvRmuwkgOws?si=SOUU6i4a5omwU3sv",
     "videoPartial": false,
     "videoOnYoutube": false,
     "records": [
         {
             "user": "www",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/e1a39b37-6c72-4936-8dd1-26e5273f15ed",
+            "link": "",
             "percent": 100,
             "completedAt": "2025-10-16"
         },
         {
             "user": "H",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/e1a39b37-6c72-4936-8dd1-26e5273f15ed",
+            "link": "https://youtu.be/MvRmuwkgOws?si=SOUU6i4a5omwU3sv",
             "percent": 100,
             "completedAt": "2025-10-16"
         },
         {
             "user": "Sdddg",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/e1a39b37-6c72-4936-8dd1-26e5273f15ed",
+            "link": "",
             "percent": 100,
             "completedAt": "2025-10-19"
         },
         {
             "user": "Strenatos",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/e1a39b37-6c72-4936-8dd1-26e5273f15ed",
+            "link": "",
             "percent": 100,
             "completedAt": "2025-10-22"
         },
         {
             "user": "Cookie II",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/e1a39b37-6c72-4936-8dd1-26e5273f15ed",
+            "link": "",
             "percent": 100,
             "completedAt": "2025-10-22"
-        },
-        {
-            "user": "LLGgamer140",
-            "link": "https://nodejs-production-eeb9.up.railway.app/levelLeaderboard/e1a39b37-6c72-4936-8dd1-26e5273f15ed",
-            "percent": 100,
-            "completedAt": "2025-11-04"
         }
     ]
 }
