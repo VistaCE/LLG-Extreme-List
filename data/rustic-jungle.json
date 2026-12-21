@@ -9,7 +9,7 @@
     "difficulty": "Tier II",
     "verification": "https://youtu.be/MvRmuwkgOws?si=SOUU6i4a5omwU3sv",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "www",
