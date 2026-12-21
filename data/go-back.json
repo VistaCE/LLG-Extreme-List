@@ -10,7 +10,7 @@
     "difficulty": "Tier II",
     "verification": "https://youtu.be/Gi_9Ug19bps?si=wUR8TUiJIKwTwTQq",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "Fun",
