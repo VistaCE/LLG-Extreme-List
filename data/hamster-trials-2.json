@@ -10,7 +10,7 @@
     "difficulty": "Tier I",
     "verification": "https://youtu.be/MQYBiBpCSz8?si=yOEXAZjASgPfqpwn",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "Epic_Hamsterr",
