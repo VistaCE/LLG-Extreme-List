@@ -8,9 +8,9 @@
     "verifier": "Explorer",
     "firstVictor": "Yaboz505",
     "difficulty": "Tier V",
-    "verification": "",
+    "verification": "https://youtu.be/oaQ3KXLeSos",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "Yaboz505",
@@ -26,7 +26,7 @@
         },
         {
             "user": "H",
-            "link": "",
+            "link": "https://youtu.be/oaQ3KXLeSos",
             "percent": 100,
             "completedAt": "2026-05-06"
         },
