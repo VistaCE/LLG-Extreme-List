@@ -1,0 +1,29 @@
+{
+    "id": "9e62a4b4-16e3-43dc-8800-f1663728ef3d",
+    "name": "A1",
+    "link": "https://www.doodleslauncher.com/LawsonLevelsGallery?level=9e62a4b4-16e3-43dc-8800-f1663728ef3d",
+    "creators": [
+        "Stranger"
+    ],
+    "verifier": "Stranger",
+    "firstVictor": "Manti",
+    "difficulty": "Tier IV",
+    "label": "cyan",
+    "verification": "",
+    "videoPartial": false,
+    "videoOnYoutube": false,
+    "records": [
+        {
+            "user": "Manti",
+            "link": "https://www.youtube.com/watch?v=Tgz8zViZKnA",
+            "percent": 100,
+            "completedAt": "2026-12-23"
+        },
+        {
+            "user": "H",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-12-25"
+        }
+    ]
+}
