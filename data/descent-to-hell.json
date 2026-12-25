@@ -8,9 +8,10 @@
     "verifier": "0ffbrand",
     "firstVictor": "Fun",
     "difficulty": "Tier V",
-    "verification": "",
+    "label": "green",
+    "verification": "https://youtu.be/_m94_FBG9ko?si=c2_MuDE9mh0m-yHv",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "Sdddg",
@@ -44,7 +45,7 @@
         },
         {
             "user": "H",
-            "link": "",
+            "link": "https://youtu.be/_m94_FBG9ko?si=c2_MuDE9mh0m-yHv",
             "percent": 100,
             "completedAt": "2026-05-23"
         },
