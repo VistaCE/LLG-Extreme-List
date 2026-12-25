@@ -9,9 +9,9 @@
     "firstVictor": "WHOAMI",
     "difficulty": "Tier I",
   "label": "cyan",
-    "verification": "",
+    "verification": "https://youtu.be/PURnNRwXc-E",
     "videoPartial": false,
-    "videoOnYoutube": false,
+    "videoOnYoutube": true,
     "records": [
         {
             "user": "WHOAMI",
@@ -21,7 +21,7 @@
         },
         {
             "user": "H",
-            "link": "",
+            "link": "https://youtu.be/PURnNRwXc-E",
             "percent": 100,
             "completedAt": "2026-10-27"
         },
