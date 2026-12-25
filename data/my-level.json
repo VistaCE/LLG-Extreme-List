@@ -1,0 +1,40 @@
+{
+    "id": "a58512f9-b8eb-4f39-83e9-ad14721b632b",
+    "name": "My Level",
+    "link": "https://www.doodleslauncher.com/LawsonLevelsGallery?level=a58512f9-b8eb-4f39-83e9-ad14721b632b",
+    "creators": [
+        "-blitb"
+    ],
+    "verifier": "-blitb",
+    "firstVictor": "Dragon The 4th",
+    "difficulty": "Tier I",
+    "verification": "",
+    "videoPartial": false,
+    "videoOnYoutube": false,
+    "records": [
+        {
+            "user": "Dragon The 4th",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-12-21"
+        },
+        {
+            "user": "Strenatos",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-12-22"
+        },
+        {
+            "user": "-Benry",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-12-22"
+        },
+      {
+            "user": "H",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-12-25"
+        }
+    ]
+}
