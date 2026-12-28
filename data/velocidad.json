@@ -323,6 +323,18 @@
             "link": "",
             "percent": 100,
             "completedAt": "2026-11-20"
+        },
+        {
+            "user": "Stranger",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-12-21"
+        },
+        {
+            "user": "Camden",
+            "link": "",
+            "percent": 100,
+            "completedAt": "2026-12-24"
         }
     ]
 }
