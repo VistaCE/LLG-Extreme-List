@@ -88,6 +88,6 @@
 .page-leaderboard .player .table .level {
     width: 100%;
 }
-.page-leaderboard .player .table a:hover {
+.page-leaderboard .player .table a[href]:hover {
     text-decoration: underline;
 }

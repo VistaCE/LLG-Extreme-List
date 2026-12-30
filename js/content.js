@@ -11,6 +11,14 @@ const dir = './data';
  */
 const hiddenFromLeaderboard = ['AnOrangeGamer', 'LLGgamer140'];
 
+/**
+ * Proof link to show for a record. Links that only point at the LLG
+ * leaderboard aren't shown, as opposed to e.g. a video.
+ */
+function proofLink(link) {
+    return !link || link.includes('/levelLeaderboard/') ? '' : link;
+}
+
 export async function fetchList() {
     const listResult = await fetch(`${dir}/_list.json`);
     try {
@@ -24,9 +32,9 @@ export async function fetchList() {
                         {
                             ...level,
                             path,
-                            records: level.records.sort(
-                                (a, b) => b.percent - a.percent,
-                            ),
+                            records: level.records
+                                .map((r) => ({ ...r, link: proofLink(r.link) }))
+                                .sort((a, b) => b.percent - a.percent),
                         },
                         null,
                     ];
